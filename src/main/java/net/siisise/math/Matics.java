@@ -85,25 +85,53 @@ public class Matics {
 
     /**
      * 数値を範囲内に丸める.
+     * @deprecated #clamp(int,int,int)
      * @param v 元
      * @param min 最小値
      * @param max 最大値
      * @return vを最小値と最大値の間に丸めた値
      * @see #sorted(int...) 判定のみ 
      */
+    @Deprecated
     public static int range(int v, int min, int max) {
         return ( v < min ) ? min : ( v > max ) ? max : v; 
     }
 
     /**
+     * 値を最小値から最大値の間に丸める.
+     * min > max のとき, min優先.
+     * @param v 値
+     * @param min 最小値
+     * @param max 最大値
+     * @return 丸め値
+     */
+    public static int clamp(int v, int min, int max) {
+        return ( v < min ) ? min : ( v > max ) ? max : v;
+    }
+
+    /**
      * 数値を範囲内に丸める.
+     * @deprecated #clamp(long,long,long)
      * @param v 元
      * @param min 最小値
      * @param max 最大値
      * @return vを最小値と最大値の間に丸めた値
      */
+    @Deprecated
     public static long range(long v, long min, long max) {
         return ( v < min ) ? min : ( v > max ) ? max : v; 
+    }
+
+    /**
+     * 値を最小値から最大値の間に丸める.
+     * min > max のとき, min優先.
+     * @param v 値
+     * @param min 最小値
+     * @param max 最大値
+     * @return 丸め値
+     */
+    public static long clamp(long v, long min, long max) {
+        return ( v < min ) ? min : ( v > max ) ? max : v;
     }
 
     /**
