@@ -896,7 +896,7 @@ public class Bin {
      *
      * @param src byte列
      * @param offset 位置
-     * @param length 長さ
+     * @param length int長さ
      * @return int列
      */
     public static final int[] btoi(final byte[] src, int offset, int length) {

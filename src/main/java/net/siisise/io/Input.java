@@ -121,7 +121,7 @@ public interface Input {
      * outは固定サイズ、または可変サイズ
      * 固定サイズの場合は上限まで読み込む.
      * @param out 出力先
-     * @return 
+     * @return 出力長
      */
     default long get(Output out) {
         if (out instanceof OverBlock && ((OverBlock) out).hasArray()) {

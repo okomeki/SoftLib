@@ -99,7 +99,7 @@ public class Matics {
 
     /**
      * 値を最小値から最大値の間に丸める.
-     * min > max のとき, min優先.
+     * min &gt; max のとき, min優先.
      * @param v 値
      * @param min 最小値
      * @param max 最大値
@@ -124,7 +124,7 @@ public class Matics {
 
     /**
      * 値を最小値から最大値の間に丸める.
-     * min > max のとき, min優先.
+     * min &gt; max のとき, min優先.
      * @param v 値
      * @param min 最小値
      * @param max 最大値

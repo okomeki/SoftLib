@@ -163,11 +163,11 @@ public interface OverBlock extends ReadableBlock, FrontPacket, BackPacket, Index
         }
 
         /**
-         *
+         * 特定位置から取得する.
          * @param index 位置
          * @param d 複製先
-         * @param offset
-         * @param length
+         * @param offset 複製先位置
+         * @param length 長さ
          * @return これ
          */
         @Override

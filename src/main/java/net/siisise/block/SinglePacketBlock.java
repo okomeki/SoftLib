@@ -233,7 +233,7 @@ public class SinglePacketBlock extends Edit implements EditBlock {
 
     @Override
     public int backRead(byte[] buf, int offset, int length) {
-        int size = Matics.range(length, 0, backSize());
+        int size = Matics.clamp(length, 0, backSize());
         pos -= size;
         block.get(pos, buf, offset + length - size, size);
         return size;
@@ -255,7 +255,7 @@ public class SinglePacketBlock extends Edit implements EditBlock {
      */
     @Override
     public void backWrite(byte[] d, int offset, int length) {
-        int size = Matics.range(length, 0, backSize());
+        int size = Matics.clamp(length, 0, backSize());
         pos -= size;
         block.put(pos, d, offset + length - size, size);
     }
@@ -271,7 +271,7 @@ public class SinglePacketBlock extends Edit implements EditBlock {
      */
     @Override
     public void write(byte[] d, int offset, int length) {
-        length = Matics.range(length, 0, size());
+        length = Matics.clamp(length, 0, size());
         block.put(pos, d, offset, length);
         pos += length;
     }

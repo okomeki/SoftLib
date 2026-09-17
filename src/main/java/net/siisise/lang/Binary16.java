@@ -187,6 +187,11 @@ public class Binary16 extends Number {
         return isNaN(v) ? NaN : v;
     }
 
+    /**
+     * バイナリ16bitからshortに変換というなにもしない.
+     * @param v binary16
+     * @return short
+     */
     public static short binary16ToRawShortBits(short v) {
         return v;
     }
@@ -196,8 +201,8 @@ public class Binary16 extends Number {
      * sign 5 to 8 bit 指数部
      * 10 to 23 bit 仮数部
      *
-     * @param val
-     * @return
+     * @param val 浮動小数点型値
+     * @return binary16 bit値
      */
     public static short FloatToBinary16bits(float val) {
         int f = Float.floatToRawIntBits(val);

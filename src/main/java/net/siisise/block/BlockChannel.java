@@ -36,7 +36,7 @@ public class BlockChannel implements SeekableByteChannel {
      * ここからバイト列をdstに読み込む.
      * @param dst 転送先
      * @return サイズ的なもの
-     * @throws IOException 
+     * @throws IOException ByteBuffer に起因するException
      */
     @Override
     public int read(ByteBuffer dst) throws IOException {
@@ -65,6 +65,11 @@ public class BlockChannel implements SeekableByteChannel {
         return this;
     }
 
+    /**
+     * block size
+     * @return block size
+     * @throws IOException block exception
+     */
     @Override
     public long size() throws IOException {
         return block.length();

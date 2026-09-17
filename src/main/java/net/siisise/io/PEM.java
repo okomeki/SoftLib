@@ -53,7 +53,7 @@ public class PEM implements TextEncode {
      *
      * @param data バイト列ソース
      * @param fout テキスト出力先
-     * @throws java.io.IOException
+     * @throws java.io.IOException 書き込み
      */
     public void encode(byte[] data, Writer fout) throws IOException {
         fout.write(encode(data));
