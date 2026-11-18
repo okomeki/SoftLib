@@ -16,8 +16,8 @@
 package net.siisise.block;
 
 import net.siisise.io.Edit;
-import net.siisise.io.PacketA;
 import net.siisise.io.Packet;
+import net.siisise.io.PacketA;
 import net.siisise.math.Matics;
 
 /**

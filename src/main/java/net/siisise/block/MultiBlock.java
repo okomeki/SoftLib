@@ -41,6 +41,10 @@ public class MultiBlock extends OverBlock.AbstractSubOverBlock {
         number = 0;
     }
 
+    public MultiBlock() {
+        this(List.of());
+    }
+
     /**
      * 前にBlockを追加する.
      * 中のBlockの個別利用はできない.
