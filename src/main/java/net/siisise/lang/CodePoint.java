@@ -17,8 +17,8 @@ package net.siisise.lang;
 
 import java.util.Arrays;
 import java.util.stream.IntStream;
-import net.siisise.io.FrontPacket;
 import net.siisise.block.ReadableBlock;
+import net.siisise.io.FrontPacket;
 
 /**
  * RFC 3629
