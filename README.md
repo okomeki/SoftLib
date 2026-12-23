@@ -6,13 +6,13 @@ SoftLibシリーズ化してきたのでまとめて1プロジェクトでMaven 
 RFCから拾って実装してみたものが多いかもしれません。
 
 - SoftLib BASE64やPacketなどをまとめたものです。
+- SoftLibXML XML APIをオブジェクト指向っぽくまとめる方向
 - SoftLibRebind データ変換するもの。
 - SoltLibABNF BNF,ABNF,EBNFのparser, CC。
 - SoftLibRFC RFCのABNFを抽出したもの。HTTPなどの拡張にも対応。
 - SoftLibJSON JSONのparser, Object Mapping, JSON PやJSON Bの実装。
 - SoftLibREST RESTの周辺を組んでみる予定。
 - SoftLibMIME mail系のエンコード、デコード
-- SoftLibXML XML APIをオブジェクト指向っぽくまとめる方向
 - SoftLibCrypt DES,AES,MessageDigest,SHA-1,SHA-2,SHA-3,HMACなど暗号系の実装 PKI系もあったかな
 - SoftLibNature Nature RemoをつついてみるSoftLibRESTの実験。(未公開)
 - SoftLibJ3BIF Mapping を利用してDBを自動生成してみたりする実験。PostgreSQLで。
@@ -30,7 +30,7 @@ Java Module System JDK 11用
 <dependency>
     <groupId>net.siisise</groupId>
     <artifactId>softlib.module</artifactId>
-    <version>1.2.1</version>
+    <version>1.2.2</version>
     <type>jar</type>
 </dependency>
 ~~~
@@ -45,8 +45,8 @@ JDK 8用
 ~~~
 時々変わることがあるので特定バージョンを指定するか、SoftLibJSONなど使用したい機能経由で指定するのがおすすめです。
 
-リリース版 1.2.1 ぐらい。
-次版 1.2.2-SNAPSHOT
+リリース版 1.2.2 ぐらい。
+次版 1.2.3-SNAPSHOT
 
 ~~~
 <version>[1.2.0,)</version>

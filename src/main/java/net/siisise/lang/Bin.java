@@ -424,6 +424,21 @@ public class Bin {
     }
 
     /**
+     * a と b の xor 計算を a に戻す
+     *
+     * @param a 結果もこっちへ
+     * @param b
+     * @return a = a ^ b
+     */
+    public static int[] xorl(int[] a, int[] b) {
+        int len = Math.min(a.length, b.length);
+        for (int i = 0; i < len; i++) {
+            a[i] ^= b[i];
+        }
+        return a;
+    }
+
+    /**
      * long列のXOR
      *
      * @param a
